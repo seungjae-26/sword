@@ -1,0 +1,27 @@
+diff --git a/style.css b/style.css
+new file mode 100644
+index 0000000000000000000000000000000000000000..03c0221714f87c80ec038e9ab730d4b2d97c2d9d
+--- /dev/null
++++ b/style.css
+@@ -0,0 +1,21 @@
++@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;600;700&display=swap');
++
++:root { color: #f8f0d8; background: #101722; font-family: "Noto Sans KR", sans-serif; }
++* { box-sizing: border-box; }
++body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 28px 16px; background: radial-gradient(circle at 50% 0%, #283d57 0%, #111927 47%, #080d15 100%); }
++.game-shell { width: min(100%, 540px); overflow: hidden; border: 1px solid #a68043; border-radius: 24px; background: linear-gradient(145deg, #243344, #121b28 60%); box-shadow: 0 24px 80px #000a; }
++header { text-align: center; padding: 38px 25px 20px; background: linear-gradient(#20334b, transparent); }
++.eyebrow { margin: 0; color: #e4bd6d; font-size: .72rem; font-weight: 700; letter-spacing: .18em; }
++h1 { margin: 6px 0 4px; font-family: "Black Han Sans", sans-serif; font-size: clamp(2.2rem, 9vw, 3.2rem); font-weight: 400; text-shadow: 0 3px #493616; }
++.subtitle { margin: 0; color: #b7c1cc; font-size: .92rem; }
++.sword-card { display: flex; align-items: center; gap: 30px; margin: 8px 24px 22px; padding: 24px; border: 1px solid #4a6075; border-radius: 16px; background: #0d1520aa; }
++.sword { position: relative; width: 70px; height: 124px; filter: drop-shadow(0 0 12px #c7e9ff77); transform: rotate(45deg); transition: filter .35s, transform .35s; }
++.sword::before { content: ""; position: absolute; left: 28px; top: 4px; width: 15px; height: 82px; border-radius: 9px 9px 2px 2px; background: linear-gradient(90deg, #7893a9, #effaff 50%, #7491a8); clip-path: polygon(50% 0, 100% 100%, 50% 91%, 0 100%); }
++.sword::after { content: ""; position: absolute; left: 7px; top: 78px; width: 57px; height: 12px; border-radius: 3px; background: linear-gradient(#e6bf65, #835b22); box-shadow: 0 12px 0 -3px #8e6030; }
++.sword span { position: absolute; left: 29px; top: 90px; width: 14px; height: 35px; border-radius: 3px; background: repeating-linear-gradient(90deg, #4c2b17 0 4px, #c18b3f 4px 7px); }
++.sword.legendary { filter: drop-shadow(0 0 20px #ffce45) drop-shadow(0 0 7px #fff); transform: rotate(45deg) scale(1.1); }
++.label { margin: 0; color: #9cabb9; font-size: .8rem; }.level { line-height: 1; color: #ffd36a; }.level span { font-size: 1.8rem; }.level strong { font-size: 4rem; font-family: "Black Han Sans", sans-serif; font-weight: 400; }.sword-info > p:last-child { margin: 4px 0 0; color: #dce5ed; font-size: .9rem; }
++.stats { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0 24px; border-top: 1px solid #405266; border-bottom: 1px solid #405266; }.stats div { padding: 14px 8px; text-align: center; }.stats div + div { border-left: 1px solid #405266; }.stats span, .stats strong { display: block; }.stats span { color: #9cabb9; font-size: .73rem; }.stats strong { margin-top: 4px; color: #fff0bf; font-size: .94rem; }
++.action-area { padding: 24px; text-align: center; } #enhance { width: 100%; border: 0; border-radius: 12px; padding: 17px; cursor: pointer; color: #24170a; background: linear-gradient(135deg, #ffe29a, #e3a73d); box-shadow: 0 5px 0 #8e5e1b, 0 8px 20px #dca43b55; font: 700 1.1rem "Noto Sans KR", sans-serif; transition: transform .12s, filter .12s; } #enhance:hover { filter: brightness(1.1); } #enhance:active { transform: translateY(4px); box-shadow: 0 1px 0 #8e5e1b; } #enhance:disabled { cursor: not-allowed; filter: grayscale(.7); }.message { min-height: 24px; margin: 15px 0 0; font-size: .9rem; color: #b7c1cc; }.message.success { color: #88f3ab; }.message.fail { color: #ff9494; }
++.record { padding: 18px 24px 22px; background: #0b111a99; }.record-heading { display: flex; align-items: center; justify-content: space-between; } h2 { margin: 0; font-size: 1rem; } #reset { border: 0; color: #aab8c5; background: transparent; cursor: pointer; font: .8rem "Noto Sans KR", sans-serif; text-decoration: underline; } ol { max-height: 130px; margin: 12px 0 0; padding: 0; overflow: auto; list-style: none; } li { padding: 8px 10px; border-radius: 6px; color: #b5c0cb; font-size: .82rem; } li:nth-child(odd) { background: #ffffff08; }.save-note { margin: 0; padding: 12px; color: #718091; background: #080d14; text-align: center; font-size: .72rem; }
++@media (max-width: 380px) { .sword-card { gap: 12px; padding: 18px; margin-inline: 16px; }.stats { margin-inline: 16px; }.action-area, .record { padding-inline: 16px; } }
