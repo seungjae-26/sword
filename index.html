@@ -1,0 +1,55 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..36ea1dad40a09a043a3a9700e331729d188003a0
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,45 @@
++<!doctype html>
++<html lang="ko">
++  <head>
++    <meta charset="UTF-8" />
++    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++    <title>검 강화소</title>
++    <link rel="stylesheet" href="style.css" />
++  </head>
++  <body>
++    <main class="game-shell">
++      <header>
++        <p class="eyebrow">FORGE YOUR LEGEND</p>
++        <h1>검 강화소</h1>
++        <p class="subtitle">강화에 성공해 전설의 검을 완성하세요.</p>
++      </header>
++
++      <section class="sword-card" aria-label="현재 검 상태">
++        <div id="sword" class="sword" aria-hidden="true"><span></span></div>
++        <div class="sword-info">
++          <p class="label">현재 강화 단계</p>
++          <div class="level"><span>+</span><strong id="level">0</strong></div>
++          <p id="sword-name">낡은 견습생의 검</p>
++        </div>
++      </section>
++
++      <section class="stats" aria-label="강화 정보">
++        <div><span>성공 확률</span><strong id="chance">95%</strong></div>
++        <div><span>필요 골드</span><strong id="cost">100 G</strong></div>
++        <div><span>보유 골드</span><strong id="gold">1,000 G</strong></div>
++      </section>
++
++      <section class="action-area">
++        <button id="enhance" type="button">검 강화하기</button>
++        <p id="message" class="message" role="status">행운을 빕니다, 모험가!</p>
++      </section>
++
++      <section class="record" aria-label="강화 기록">
++        <div class="record-heading"><h2>최근 기록</h2><button id="reset" type="button">새로 시작</button></div>
++        <ol id="history"><li>아직 강화 기록이 없습니다.</li></ol>
++      </section>
++      <p class="save-note">게임 진행 상황은 이 브라우저에 자동 저장됩니다.</p>
++    </main>
++    <script src="game.js"></script>
++  </body>
++</html>
+ 
+EOF
+)
